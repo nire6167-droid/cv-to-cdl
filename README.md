@@ -78,4 +78,12 @@ Figures/     <figure name>.png + .pdf at 600 dpi, plus Cdl_Fit.png/.pdf
 
 ## License
 
-No license file yet — all rights reserved until one is chosen. Open an issue if you want to reuse the code and we can settle on MIT or Apache-2.0.
+Apache License 2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE). Copyright 2026 nire6167-droid.
+
+You may use, modify and redistribute this software, including commercially, provided you keep the license and attribution notices and state any changes you made. The license also includes an explicit patent grant from contributors and a disclaimer of warranty — if you use the tool in a published paper, please cite the repository.
+
+## Citing
+
+```
+CV to Cdl (v0.7.0). https://github.com/nire6167-droid/cv-to-cdl
+```

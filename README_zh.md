@@ -180,10 +180,6 @@ python tests\test_export_image.py  :: Times New Roman、8.5/17.5 cm @600 dpi、�
 4. Excel 为逐单元格写入，十万行以上会明显变慢；大批量请用命令行 CSV（同样数据量下快一个量级）。
 5. 解析仍在 GUI 主线程执行，几百个文件的批次会短暂假死。
 
+## 许可
 
-
-
-
-
-
-
+Apache License 2.0，见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。版权 2026 nire6167-droid。可自由使用、修改与再分发（含商用），需保留协议与署名声明并标注修改；协议含专利授权与免责条款。
