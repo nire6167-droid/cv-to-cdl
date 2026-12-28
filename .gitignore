@@ -1,0 +1,17 @@
+.venv/
+build/
+dist/
+release/
+__pycache__/
+*.pyc
+*.spec
+
+# 打包与本地输出
+Ivium_Analysis_demo/
+*.xlsx
+!sample_data/**/*.xlsx
+
+# 临时/日志
+*.log
+Thumbs.db
+desktop.ini
