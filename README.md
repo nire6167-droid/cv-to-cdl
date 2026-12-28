@@ -4,6 +4,16 @@ A small Windows desktop tool for electrochemists: drop in cyclic-voltammetry dat
 
 ![main window](docs/screenshot.png)
 
+## Download and run (no Python needed)
+
+Grab **[`bin/CVtoCdl_portable.exe`](bin/CVtoCdl_portable.exe)** (47 MB, Windows x64, v0.7.0, single file — double-click, no installation, first start takes about 3 seconds). SHA-256 of the committed file:
+
+```
+5C951C54A5E4957E5E921FDF13D139EF7BCFD4DD4CACC979DB91109B058BF2E2
+```
+
+Build from source below if you prefer; the folder build (`dist\CVtoCdl\CVtoCdl.exe`) starts faster but must be kept together with its `_internal` directory.
+
 ## What it does
 
 - **Reads more than one vendor.** Ivium `.ids` (parsed natively, including method block area and per-cycle blocks), CHI/辰华 `.txt` exports, plain two-column `.csv`/`.tsv`/`.dat`, and `.xlsx`/`.xls` sheets.
